@@ -22,3 +22,4 @@ Along the way: CTO @ L Plate (driving-lessons marketplace, $120k ARR, full-stack
 ## Get in touch
 
 [algosoup.ai](https://www.algosoup.ai)
+
