@@ -1,6 +1,6 @@
 # Alexander Reid
 
-Co-founder @ **[Algosoup](https://www.algosoup.ai)**, where we deploy AI-native engineers into enterprises to design, prototype, launch, and maintain LLM and generative AI systems.
+Co-founder @ **[Algosoup](https://www.algosoup.ai)** - AI forward deployed engineering
 
 ## Before this
 
